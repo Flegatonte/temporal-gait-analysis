@@ -6,6 +6,17 @@ build-backend = "setuptools.build_meta"
 name = "temporal-gait-analysis"
 version = "0.1.0"
 requires-python = ">=3.9"
+description = "Part-based temporal Transformer for silhouette gait recognition"
+readme = "README.md"
+dependencies = [
+    "torch>=2.3",
+    "numpy>=1.23",
+    "opencv-python-headless>=4.7",
+    "tqdm>=4.64",
+]
+
+[project.scripts]
+temporal-gait-analysis = "temporal_gait_analysis.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
